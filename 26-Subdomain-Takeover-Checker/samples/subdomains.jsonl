@@ -1,0 +1,11 @@
+# sample data for a made-up domain, example-corp.test
+{"name": "www.example-corp.test", "cname": null, "status": 200, "body": "Welcome"}
+{"name": "blog.example-corp.test", "cname": "examplecorp.github.io", "cname_resolves": true, "status": 404, "body": "There isn't a GitHub Pages site here."}
+{"name": "docs.example-corp.test", "cname": "examplecorp-docs.github.io", "cname_resolves": true, "status": 200, "body": "<h1>Docs</h1>"}
+{"name": "assets.example-corp.test", "cname": "example-assets.s3.amazonaws.com", "cname_resolves": true, "status": 404, "body": "<Error><Code>NoSuchBucket</Code></Error>"}
+{"name": "staging.example-corp.test", "cname": "example-staging.herokuapp.com", "cname_resolves": true, "status": 404, "body": "<title>No such app</title>"}
+{"name": "app.example-corp.test", "cname": "examplecorp-app.azurewebsites.net", "cname_resolves": false, "status": null, "body": ""}
+{"name": "shop.example-corp.test", "cname": "example-corp.myshopify.com", "cname_resolves": true, "status": 200, "body": "Shop home"}
+{"name": "old.example-corp.test", "cname": "legacy.vendor-gone.test", "cname_resolves": false, "status": null, "body": ""}
+{"name": "cdn.example-corp.test", "cname": "example.fastly.net", "cname_resolves": true, "status": 404, "body": ""}
+{"name": "mail.example-corp.test", "cname": "mail.provider.test", "cname_resolves": true, "status": 200, "body": "ok"}

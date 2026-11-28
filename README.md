@@ -29,5 +29,6 @@ Small security tools I'm building while learning SOC, networking, Linux and VAPT
 | 23 | [Beaconing Detector](./23-Beaconing-Detector) | Reads proxy logs and finds C2 beaconing by checking for connections to one domain at regular intervals, with MITRE ATT&CK IDs |
 | 24 | [Directory Fuzzer](./24-Directory-Fuzzer) | Tries paths from a wordlist on a local lab app and finds hidden files like .env, .git and backups, while filtering out soft 404 pages |
 | 25 | [Sigma Rule Tester](./25-Sigma-Rule-Tester) | Runs Sigma detection rules against JSON log events, shows which rules fire with MITRE ATT&CK IDs and checks the rule files for missing fields |
+| 26 | [Subdomain Takeover Checker](./26-Subdomain-Takeover-Checker) | Reads saved DNS and HTTP data for subdomains and finds dangling CNAMEs to GitHub Pages, S3, Heroku, Azure and more that anyone could claim |
 
 Satish R - https://www.linkedin.com/in/cybersatish
