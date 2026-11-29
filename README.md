@@ -30,5 +30,6 @@ Small security tools I'm building while learning SOC, networking, Linux and VAPT
 | 24 | [Directory Fuzzer](./24-Directory-Fuzzer) | Tries paths from a wordlist on a local lab app and finds hidden files like .env, .git and backups, while filtering out soft 404 pages |
 | 25 | [Sigma Rule Tester](./25-Sigma-Rule-Tester) | Runs Sigma detection rules against JSON log events, shows which rules fire with MITRE ATT&CK IDs and checks the rule files for missing fields |
 | 26 | [Subdomain Takeover Checker](./26-Subdomain-Takeover-Checker) | Reads saved DNS and HTTP data for subdomains and finds dangling CNAMEs to GitHub Pages, S3, Heroku, Azure and more that anyone could claim |
+| 27 | [Kerberoasting Detector](./27-Kerberoasting-Detector) | Reads Windows 4769 events and finds accounts that request many RC4 service tickets in a short time, with MITRE ATT&CK ID |
 
 Satish R - https://www.linkedin.com/in/cybersatish
