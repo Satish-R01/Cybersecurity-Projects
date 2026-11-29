@@ -1,0 +1,5 @@
+python3 lab_app.py 8000 &
+python3 ssrf_tester.py http://127.0.0.1:8000/fetch --param url
+python3 ssrf_tester.py http://127.0.0.1:8000/fetch2 --param url
+python3 ssrf_tester.py http://127.0.0.1:8000/fetch3 --param url
+python3 ssrf_tester.py http://127.0.0.1:8000/fetch --param url --json

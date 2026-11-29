@@ -31,5 +31,6 @@ Small security tools I'm building while learning SOC, networking, Linux and VAPT
 | 25 | [Sigma Rule Tester](./25-Sigma-Rule-Tester) | Runs Sigma detection rules against JSON log events, shows which rules fire with MITRE ATT&CK IDs and checks the rule files for missing fields |
 | 26 | [Subdomain Takeover Checker](./26-Subdomain-Takeover-Checker) | Reads saved DNS and HTTP data for subdomains and finds dangling CNAMEs to GitHub Pages, S3, Heroku, Azure and more that anyone could claim |
 | 27 | [Kerberoasting Detector](./27-Kerberoasting-Detector) | Reads Windows 4769 events and finds accounts that request many RC4 service tickets in a short time, with MITRE ATT&CK ID |
+| 28 | [SSRF Tester](./28-SSRF-Tester) | Sends localhost, cloud metadata, file:// and IP bypass payloads to a URL parameter of a local lab app and checks if the server fetched them |
 
 Satish R - https://www.linkedin.com/in/cybersatish
