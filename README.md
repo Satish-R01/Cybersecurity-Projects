@@ -32,5 +32,6 @@ Small security tools I'm building while learning SOC, networking, Linux and VAPT
 | 26 | [Subdomain Takeover Checker](./26-Subdomain-Takeover-Checker) | Reads saved DNS and HTTP data for subdomains and finds dangling CNAMEs to GitHub Pages, S3, Heroku, Azure and more that anyone could claim |
 | 27 | [Kerberoasting Detector](./27-Kerberoasting-Detector) | Reads Windows 4769 events and finds accounts that request many RC4 service tickets in a short time, with MITRE ATT&CK ID |
 | 28 | [SSRF Tester](./28-SSRF-Tester) | Sends localhost, cloud metadata, file:// and IP bypass payloads to a URL parameter of a local lab app and checks if the server fetched them |
+| 29 | [Vulnerability Risk Prioritizer](./29-Vulnerability-Risk-Prioritizer) | Joins Nmap and scanner results with asset data, EPSS/KEV and IDS alerts, gives each CVE a risk score, P1-P4 priority and fix date, and shows pivot risk |
 
 Satish R - https://www.linkedin.com/in/cybersatish
