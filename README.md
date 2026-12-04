@@ -33,5 +33,6 @@ Small security tools I'm building while learning SOC, networking, Linux and VAPT
 | 27 | [Kerberoasting Detector](./27-Kerberoasting-Detector) | Reads Windows 4769 events and finds accounts that request many RC4 service tickets in a short time, with MITRE ATT&CK ID |
 | 28 | [SSRF Tester](./28-SSRF-Tester) | Sends localhost, cloud metadata, file:// and IP bypass payloads to a URL parameter of a local lab app and checks if the server fetched them |
 | 29 | [Vulnerability Risk Prioritizer](./29-Vulnerability-Risk-Prioritizer) | Joins Nmap and scanner results with asset data, EPSS/KEV and IDS alerts, gives each CVE a risk score, P1-P4 priority and fix date, and shows pivot risk |
+| 30 | [TLS Certificate Auditor](./30-TLS-Certificate-Auditor) | Reads a saved TLS inventory and finds expired or mismatched certificates, weak keys and signatures, legacy protocols and ciphers, missing HSTS and one certificate shared by many hosts, with score, P1-P4 priority and fix date |
 
 Satish R - https://www.linkedin.com/in/cybersatish

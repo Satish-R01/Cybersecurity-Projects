@@ -1,0 +1,25 @@
+# TLS Certificate Auditor settings (reads a saved inventory, never connects out)
+as_of: "2026-12-04"          # "today" for expiry maths, change with --as-of
+expiry_warn_days: 30
+max_validity_days: 398
+min_rsa_bits: 2048
+weak_sig: [md5, sha1]
+legacy_protocols: [SSLv2, SSLv3, TLSv1.0, TLSv1.1]
+weak_cipher_words: ["RC4", "3DES", "NULL", "EXPORT", "DES-CBC", "anon", "MD5"]
+shared_cert_hosts: 4         # same certificate on this many hosts = big blast radius
+weights: {critical: 30, high: 18, medium: 8, low: 3}
+fix_days: {critical: 2, high: 7, medium: 30, low: 90}
+rules:
+  expired:        {sev: critical, cwe: CWE-298, ref: "NIST SP 800-52r2 3.3", title: Certificate expired}
+  expiring:       {sev: medium,   cwe: CWE-298, ref: "NIST SP 800-52r2 3.3", title: Certificate expires soon}
+  hostname:       {sev: critical, cwe: CWE-297, ref: "RFC 6125", title: Hostname not covered by certificate}
+  self_signed:    {sev: high,     cwe: CWE-295, ref: "OWASP A02:2021", title: Self-signed certificate}
+  weak_key:       {sev: high,     cwe: CWE-326, ref: "NIST SP 800-57", title: Weak RSA key}
+  weak_sig:       {sev: high,     cwe: CWE-328, ref: "CA/B Forum BR", title: Weak signature algorithm}
+  legacy_proto:   {sev: high,     cwe: CWE-327, ref: "PCI DSS 4.2.1", title: Legacy TLS/SSL protocol enabled}
+  no_modern:      {sev: critical, cwe: CWE-327, ref: "NIST SP 800-52r2 3.1", title: No TLS 1.2 or 1.3}
+  weak_cipher:    {sev: high,     cwe: CWE-327, ref: "PCI DSS 4.2.1", title: Weak cipher suite offered}
+  chain:          {sev: medium,   cwe: CWE-295, ref: "RFC 5246 7.4.2", title: Incomplete certificate chain}
+  long_validity:  {sev: low,      cwe: CWE-298, ref: "CA/B Forum BR 6.3.2", title: Validity longer than 398 days}
+  no_hsts:        {sev: low,      cwe: CWE-319, ref: "RFC 6797", title: HSTS missing}
+  shared_cert:    {sev: medium,   cwe: CWE-322, ref: "Key hygiene", title: One certificate shared by many hosts}

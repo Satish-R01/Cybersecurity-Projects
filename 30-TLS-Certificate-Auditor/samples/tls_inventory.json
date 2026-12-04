@@ -1,0 +1,396 @@
+[
+ {
+  "host": "www.lab.example",
+  "port": 443,
+  "protocols": [
+   "TLSv1.2",
+   "TLSv1.3"
+  ],
+  "ciphers": [
+   "TLS_AES_256_GCM_SHA384",
+   "ECDHE-RSA-AES128-GCM-SHA256"
+  ],
+  "chain_complete": true,
+  "hsts": true,
+  "cert": {
+   "cn": "www.lab.example",
+   "sans": [
+    "www.lab.example"
+   ],
+   "issuer": "Example Lab CA R1",
+   "subject": "CN=www.lab.example",
+   "not_before": "2026-03-02",
+   "not_after": "2027-03-01",
+   "key_type": "RSA",
+   "key_bits": 2048,
+   "sig_alg": "sha256WithRSAEncryption",
+   "fingerprint": "SHA256:7777772e6c61622e6578616d706c650000000000"
+  }
+ },
+ {
+  "host": "shop.lab.example",
+  "port": 443,
+  "protocols": [
+   "TLSv1.2",
+   "TLSv1.3"
+  ],
+  "ciphers": [
+   "TLS_AES_256_GCM_SHA384",
+   "ECDHE-RSA-AES128-GCM-SHA256"
+  ],
+  "chain_complete": true,
+  "hsts": true,
+  "cert": {
+   "cn": "shop.lab.example",
+   "sans": [
+    "shop.lab.example"
+   ],
+   "issuer": "Example Lab CA R1",
+   "subject": "CN=shop.lab.example",
+   "not_before": "2025-11-01",
+   "not_after": "2026-11-30",
+   "key_type": "RSA",
+   "key_bits": 2048,
+   "sig_alg": "sha256WithRSAEncryption",
+   "fingerprint": "SHA256:73686f702e6c61622e6578616d706c6500000000"
+  }
+ },
+ {
+  "host": "api.lab.example",
+  "port": 443,
+  "protocols": [
+   "TLSv1.2",
+   "TLSv1.3"
+  ],
+  "ciphers": [
+   "TLS_AES_256_GCM_SHA384",
+   "ECDHE-RSA-AES128-GCM-SHA256"
+  ],
+  "chain_complete": true,
+  "hsts": true,
+  "cert": {
+   "cn": "api.lab.example",
+   "sans": [
+    "api.lab.example"
+   ],
+   "issuer": "Example Lab CA R1",
+   "subject": "CN=api.lab.example",
+   "not_before": "2026-03-22",
+   "not_after": "2026-12-20",
+   "key_type": "RSA",
+   "key_bits": 2048,
+   "sig_alg": "sha256WithRSAEncryption",
+   "fingerprint": "SHA256:6170692e6c61622e6578616d706c650000000000"
+  }
+ },
+ {
+  "host": "old-intranet.lab.example",
+  "port": 8443,
+  "protocols": [
+   "SSLv3",
+   "TLSv1.0",
+   "TLSv1.1"
+  ],
+  "ciphers": [
+   "RC4-SHA",
+   "DES-CBC3-SHA"
+  ],
+  "chain_complete": true,
+  "hsts": false,
+  "cert": {
+   "cn": "old-intranet.lab.example",
+   "sans": [
+    "old-intranet.lab.example"
+   ],
+   "issuer": "Example Lab CA R1",
+   "subject": "CN=old-intranet.lab.example",
+   "not_before": "2026-06-01",
+   "not_after": "2027-06-01",
+   "key_type": "RSA",
+   "key_bits": 1024,
+   "sig_alg": "sha1WithRSAEncryption",
+   "fingerprint": "SHA256:6f6c642d696e7472616e65742e6c61622e657861"
+  }
+ },
+ {
+  "host": "legacy-erp.lab.example",
+  "port": 443,
+  "protocols": [
+   "TLSv1.0",
+   "TLSv1.2"
+  ],
+  "ciphers": [
+   "ECDHE-RSA-AES128-GCM-SHA256",
+   "AES128-SHA",
+   "3DES-EDE-CBC"
+  ],
+  "chain_complete": false,
+  "hsts": true,
+  "cert": {
+   "cn": "legacy-erp.lab.example",
+   "sans": [
+    "legacy-erp.lab.example"
+   ],
+   "issuer": "Example Lab CA R1",
+   "subject": "CN=legacy-erp.lab.example",
+   "not_before": "2026-06-01",
+   "not_after": "2027-06-01",
+   "key_type": "RSA",
+   "key_bits": 2048,
+   "sig_alg": "sha256WithRSAEncryption",
+   "fingerprint": "SHA256:6c65676163792d6572702e6c61622e6578616d70"
+  }
+ },
+ {
+  "host": "build.lab.example",
+  "port": 8443,
+  "protocols": [
+   "TLSv1.2",
+   "TLSv1.3"
+  ],
+  "ciphers": [
+   "TLS_AES_256_GCM_SHA384",
+   "ECDHE-RSA-AES128-GCM-SHA256"
+  ],
+  "chain_complete": true,
+  "hsts": false,
+  "cert": {
+   "cn": "build.lab.example",
+   "sans": [
+    "build.lab.example"
+   ],
+   "issuer": "CN=build.lab.example",
+   "subject": "CN=build.lab.example",
+   "not_before": "2026-06-01",
+   "not_after": "2027-06-01",
+   "key_type": "RSA",
+   "key_bits": 2048,
+   "sig_alg": "sha256WithRSAEncryption",
+   "fingerprint": "SHA256:6275696c642e6c61622e6578616d706c65000000"
+  }
+ },
+ {
+  "host": "vpn.lab.example",
+  "port": 443,
+  "protocols": [
+   "TLSv1.2",
+   "TLSv1.3"
+  ],
+  "ciphers": [
+   "TLS_AES_256_GCM_SHA384",
+   "ECDHE-RSA-AES128-GCM-SHA256"
+  ],
+  "chain_complete": true,
+  "hsts": true,
+  "cert": {
+   "cn": "gateway.lab.example",
+   "sans": [
+    "gateway.lab.example"
+   ],
+   "issuer": "Example Lab CA R1",
+   "subject": "CN=gateway.lab.example",
+   "not_before": "2026-01-01",
+   "not_after": "2027-06-01",
+   "key_type": "RSA",
+   "key_bits": 2048,
+   "sig_alg": "sha256WithRSAEncryption",
+   "fingerprint": "SHA256:76706e2e6c61622e6578616d706c650000000000"
+  }
+ },
+ {
+  "host": "blog.lab.example",
+  "port": 443,
+  "protocols": [
+   "TLSv1.2",
+   "TLSv1.3"
+  ],
+  "ciphers": [
+   "TLS_AES_256_GCM_SHA384",
+   "ECDHE-RSA-AES128-GCM-SHA256"
+  ],
+  "chain_complete": true,
+  "hsts": false,
+  "cert": {
+   "cn": "blog.lab.example",
+   "sans": [
+    "blog.lab.example"
+   ],
+   "issuer": "Example Lab CA R1",
+   "subject": "CN=blog.lab.example",
+   "not_before": "2025-01-01",
+   "not_after": "2026-12-31",
+   "key_type": "RSA",
+   "key_bits": 2048,
+   "sig_alg": "sha256WithRSAEncryption",
+   "fingerprint": "SHA256:626c6f672e6c61622e6578616d706c6500000000"
+  }
+ },
+ {
+  "host": "a1.lab.example",
+  "port": 443,
+  "protocols": [
+   "TLSv1.2",
+   "TLSv1.3"
+  ],
+  "ciphers": [
+   "TLS_AES_256_GCM_SHA384",
+   "ECDHE-RSA-AES128-GCM-SHA256"
+  ],
+  "chain_complete": true,
+  "hsts": true,
+  "cert": {
+   "cn": "*.lab.example",
+   "sans": [
+    "*.lab.example"
+   ],
+   "issuer": "Example Lab CA R1",
+   "subject": "CN=*.lab.example",
+   "not_before": "2026-06-01",
+   "not_after": "2027-06-01",
+   "key_type": "RSA",
+   "key_bits": 2048,
+   "sig_alg": "sha256WithRSAEncryption",
+   "fingerprint": "SHA256:wildcard0000000000000000000000000000001"
+  }
+ },
+ {
+  "host": "a2.lab.example",
+  "port": 443,
+  "protocols": [
+   "TLSv1.2",
+   "TLSv1.3"
+  ],
+  "ciphers": [
+   "TLS_AES_256_GCM_SHA384",
+   "ECDHE-RSA-AES128-GCM-SHA256"
+  ],
+  "chain_complete": true,
+  "hsts": true,
+  "cert": {
+   "cn": "*.lab.example",
+   "sans": [
+    "*.lab.example"
+   ],
+   "issuer": "Example Lab CA R1",
+   "subject": "CN=*.lab.example",
+   "not_before": "2026-06-01",
+   "not_after": "2027-06-01",
+   "key_type": "RSA",
+   "key_bits": 2048,
+   "sig_alg": "sha256WithRSAEncryption",
+   "fingerprint": "SHA256:wildcard0000000000000000000000000000001"
+  }
+ },
+ {
+  "host": "a3.lab.example",
+  "port": 443,
+  "protocols": [
+   "TLSv1.2",
+   "TLSv1.3"
+  ],
+  "ciphers": [
+   "TLS_AES_256_GCM_SHA384",
+   "ECDHE-RSA-AES128-GCM-SHA256"
+  ],
+  "chain_complete": true,
+  "hsts": true,
+  "cert": {
+   "cn": "*.lab.example",
+   "sans": [
+    "*.lab.example"
+   ],
+   "issuer": "Example Lab CA R1",
+   "subject": "CN=*.lab.example",
+   "not_before": "2026-06-01",
+   "not_after": "2027-06-01",
+   "key_type": "RSA",
+   "key_bits": 2048,
+   "sig_alg": "sha256WithRSAEncryption",
+   "fingerprint": "SHA256:wildcard0000000000000000000000000000001"
+  }
+ },
+ {
+  "host": "a4.lab.example",
+  "port": 443,
+  "protocols": [
+   "TLSv1.2",
+   "TLSv1.3"
+  ],
+  "ciphers": [
+   "TLS_AES_256_GCM_SHA384",
+   "ECDHE-RSA-AES128-GCM-SHA256"
+  ],
+  "chain_complete": true,
+  "hsts": true,
+  "cert": {
+   "cn": "*.lab.example",
+   "sans": [
+    "*.lab.example"
+   ],
+   "issuer": "Example Lab CA R1",
+   "subject": "CN=*.lab.example",
+   "not_before": "2026-06-01",
+   "not_after": "2027-06-01",
+   "key_type": "RSA",
+   "key_bits": 2048,
+   "sig_alg": "sha256WithRSAEncryption",
+   "fingerprint": "SHA256:wildcard0000000000000000000000000000001"
+  }
+ },
+ {
+  "host": "a5.lab.example",
+  "port": 443,
+  "protocols": [
+   "TLSv1.2",
+   "TLSv1.3"
+  ],
+  "ciphers": [
+   "TLS_AES_256_GCM_SHA384",
+   "ECDHE-RSA-AES128-GCM-SHA256"
+  ],
+  "chain_complete": true,
+  "hsts": true,
+  "cert": {
+   "cn": "*.lab.example",
+   "sans": [
+    "*.lab.example"
+   ],
+   "issuer": "Example Lab CA R1",
+   "subject": "CN=*.lab.example",
+   "not_before": "2026-06-01",
+   "not_after": "2027-06-01",
+   "key_type": "RSA",
+   "key_bits": 2048,
+   "sig_alg": "sha256WithRSAEncryption",
+   "fingerprint": "SHA256:wildcard0000000000000000000000000000001"
+  }
+ },
+ {
+  "host": "deep.a1.lab.example",
+  "port": 443,
+  "protocols": [
+   "TLSv1.2",
+   "TLSv1.3"
+  ],
+  "ciphers": [
+   "TLS_AES_256_GCM_SHA384",
+   "ECDHE-RSA-AES128-GCM-SHA256"
+  ],
+  "chain_complete": true,
+  "hsts": true,
+  "cert": {
+   "cn": "*.lab.example",
+   "sans": [
+    "*.lab.example"
+   ],
+   "issuer": "Example Lab CA R1",
+   "subject": "CN=*.lab.example",
+   "not_before": "2026-06-01",
+   "not_after": "2027-06-01",
+   "key_type": "RSA",
+   "key_bits": 2048,
+   "sig_alg": "sha256WithRSAEncryption",
+   "fingerprint": "SHA256:wildcard0000000000000000000000000000001"
+  }
+ }
+]
