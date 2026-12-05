@@ -1,0 +1,31 @@
+2026-12-06T09:10:00Z web01 sshd[2000]: Failed password for deploy from 203.0.113.50 port 40000 ssh2
+2026-12-06T09:10:05Z web01 sshd[2001]: Failed password for root from 203.0.113.50 port 40001 ssh2
+2026-12-06T09:10:10Z web01 sshd[2002]: Failed password for deploy from 203.0.113.50 port 40002 ssh2
+2026-12-06T09:10:15Z web01 sshd[2003]: Failed password for admin from 203.0.113.50 port 40003 ssh2
+2026-12-06T09:10:20Z web01 sshd[2004]: Failed password for admin from 203.0.113.50 port 40004 ssh2
+2026-12-06T09:10:25Z web01 sshd[2005]: Failed password for root from 203.0.113.50 port 40005 ssh2
+2026-12-06T09:10:30Z web01 sshd[2006]: Failed password for root from 203.0.113.50 port 40006 ssh2
+2026-12-06T09:10:35Z web01 sshd[2007]: Failed password for deploy from 203.0.113.50 port 40007 ssh2
+2026-12-06T09:10:40Z web01 sshd[2008]: Failed password for admin from 203.0.113.50 port 40008 ssh2
+2026-12-06T09:10:45Z web01 sshd[2009]: Failed password for admin from 203.0.113.50 port 40009 ssh2
+2026-12-06T09:10:50Z web01 sshd[2010]: Failed password for admin from 203.0.113.50 port 40010 ssh2
+2026-12-06T09:10:55Z web01 sshd[2011]: Failed password for deploy from 203.0.113.50 port 40011 ssh2
+2026-12-06T09:11:40Z web01 sshd[2100]: Accepted password for deploy from 203.0.113.50 port 40999 ssh2
+2026-12-06T10:00:00Z web01 sshd[4000]: Failed password for alice from 198.51.100.7 port 42000 ssh2
+2026-12-06T10:00:20Z web01 sshd[4001]: Failed password for alice from 198.51.100.7 port 42001 ssh2
+2026-12-06T10:01:00Z web01 sshd[4005]: Accepted password for alice from 198.51.100.7 port 42010 ssh2
+2026-12-06T13:00:00Z web01 sshd[3000]: Failed password for invalid user oracle from 203.0.113.99 port 41000 ssh2
+2026-12-06T13:00:03Z web01 sshd[3001]: Failed password for invalid user pi from 203.0.113.99 port 41001 ssh2
+2026-12-06T13:00:06Z web01 sshd[3002]: Failed password for invalid user oracle from 203.0.113.99 port 41002 ssh2
+2026-12-06T13:00:09Z web01 sshd[3003]: Failed password for invalid user oracle from 203.0.113.99 port 41003 ssh2
+2026-12-06T13:00:12Z web01 sshd[3004]: Failed password for invalid user oracle from 203.0.113.99 port 41004 ssh2
+2026-12-06T13:00:15Z web01 sshd[3005]: Failed password for invalid user pi from 203.0.113.99 port 41005 ssh2
+2026-12-06T13:00:18Z web01 sshd[3006]: Failed password for invalid user oracle from 203.0.113.99 port 41006 ssh2
+2026-12-06T13:00:21Z web01 sshd[3007]: Failed password for invalid user pi from 203.0.113.99 port 41007 ssh2
+2026-12-06T13:00:24Z web01 sshd[3008]: Failed password for invalid user oracle from 203.0.113.99 port 41008 ssh2
+2026-12-06T13:00:27Z web01 sshd[3009]: Failed password for invalid user pi from 203.0.113.99 port 41009 ssh2
+2026-12-06T13:00:30Z web01 sshd[3010]: Failed password for invalid user oracle from 203.0.113.99 port 41010 ssh2
+2026-12-06T13:00:33Z web01 sshd[3011]: Failed password for invalid user pi from 203.0.113.99 port 41011 ssh2
+2026-12-06T13:00:36Z web01 sshd[3012]: Failed password for invalid user test from 203.0.113.99 port 41012 ssh2
+2026-12-06T13:00:39Z web01 sshd[3013]: Failed password for invalid user pi from 203.0.113.99 port 41013 ssh2
+2026-12-06T13:00:42Z web01 sshd[3014]: Failed password for invalid user test from 203.0.113.99 port 41014 ssh2

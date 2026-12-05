@@ -34,5 +34,6 @@ Small security tools I'm building while learning SOC, networking, Linux and VAPT
 | 28 | [SSRF Tester](./28-SSRF-Tester) | Sends localhost, cloud metadata, file:// and IP bypass payloads to a URL parameter of a local lab app and checks if the server fetched them |
 | 29 | [Vulnerability Risk Prioritizer](./29-Vulnerability-Risk-Prioritizer) | Joins Nmap and scanner results with asset data, EPSS/KEV and IDS alerts, gives each CVE a risk score, P1-P4 priority and fix date, and shows pivot risk |
 | 30 | [TLS Certificate Auditor](./30-TLS-Certificate-Auditor) | Reads a saved TLS inventory and finds expired or mismatched certificates, weak keys and signatures, legacy protocols and ciphers, missing HSTS and one certificate shared by many hosts, with score, P1-P4 priority and fix date |
+| 31 | [Attack Timeline Builder](./31-Attack-Timeline-Builder) | Joins a saved web log, SSH log and firewall CSV by attacker IP into a kill-chain timeline (recon, exploit, brute force, login, exfiltration), checks the order, scores each IP and maps stages to MITRE ATT&CK |
 
 Satish R - https://www.linkedin.com/in/cybersatish

@@ -1,0 +1,18 @@
+# Attack Timeline Builder settings
+internal_nets: ["10.0.", "192.168."]
+stage_order: [recon, exploit, credential_access, initial_access, exfiltration]
+stage_points: {recon: 10, exploit: 25, credential_access: 20, initial_access: 30, exfiltration: 35}
+scanner_agents: [sqlmap, nikto, gobuster, masscan, nmap, dirbuster]
+recon:
+  min_404: 15              # 404s from one IP in the log
+  min_fw_ports: 10         # distinct ports hit in the firewall log
+exploit_patterns: ["' or ", "union select", "../../", "<script", "${jndi:", ";cat+/etc/passwd", "%27+or+"]
+bruteforce_min_fails: 8
+exfil_min_bytes: 5000000   # bytes sent out in one response or flow
+chain_window_seconds: 7200
+mitre:
+  recon: ["T1595", "Active Scanning"]
+  exploit: ["T1190", "Exploit Public-Facing Application"]
+  credential_access: ["T1110", "Brute Force"]
+  initial_access: ["T1078", "Valid Accounts"]
+  exfiltration: ["T1041", "Exfiltration Over C2 Channel"]
