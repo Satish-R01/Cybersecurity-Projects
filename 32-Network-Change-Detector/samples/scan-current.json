@@ -1,0 +1,232 @@
+{
+ "scan_time": "2026-11-08T02:00:00Z",
+ "hosts": [
+  {
+   "ip": "10.20.0.1",
+   "mac": "00:1a:2b:00:00:01",
+   "hostname": "gw",
+   "ports": [
+    {
+     "port": 22,
+     "proto": "tcp",
+     "state": "open",
+     "service": "ssh",
+     "product": "OpenSSH",
+     "version": "9.6"
+    }
+   ]
+  },
+  {
+   "ip": "10.20.0.10",
+   "mac": "00:1a:2b:00:00:02",
+   "hostname": "dc01",
+   "ports": [
+    {
+     "port": 53,
+     "proto": "tcp",
+     "state": "open",
+     "service": "domain",
+     "product": "Simple DNS",
+     "version": ""
+    },
+    {
+     "port": 88,
+     "proto": "tcp",
+     "state": "open",
+     "service": "kerberos",
+     "product": "",
+     "version": ""
+    },
+    {
+     "port": 389,
+     "proto": "tcp",
+     "state": "open",
+     "service": "ldap",
+     "product": "",
+     "version": ""
+    },
+    {
+     "port": 445,
+     "proto": "tcp",
+     "state": "open",
+     "service": "smb",
+     "product": "Samba",
+     "version": "4.18.1"
+    }
+   ]
+  },
+  {
+   "ip": "10.20.0.11",
+   "mac": "00:1a:2b:00:00:03",
+   "hostname": "db01",
+   "ports": [
+    {
+     "port": 22,
+     "proto": "tcp",
+     "state": "open",
+     "service": "ssh",
+     "product": "OpenSSH",
+     "version": "9.2"
+    },
+    {
+     "port": 5432,
+     "proto": "tcp",
+     "state": "open",
+     "service": "postgresql",
+     "product": "PostgreSQL",
+     "version": "14.2"
+    },
+    {
+     "port": 6379,
+     "proto": "tcp",
+     "state": "open",
+     "service": "redis",
+     "product": "Redis",
+     "version": "7.0.5"
+    }
+   ]
+  },
+  {
+   "ip": "10.20.0.20",
+   "mac": "00:1a:2b:00:00:04",
+   "hostname": "web01",
+   "ports": [
+    {
+     "port": 22,
+     "proto": "tcp",
+     "state": "open",
+     "service": "ssh",
+     "product": "OpenSSH",
+     "version": "9.2"
+    },
+    {
+     "port": 443,
+     "proto": "tcp",
+     "state": "open",
+     "service": "https",
+     "product": "nginx",
+     "version": "1.24.0"
+    },
+    {
+     "port": 8080,
+     "proto": "tcp",
+     "state": "open",
+     "service": "http-proxy",
+     "product": "Jetty",
+     "version": "9.4"
+    }
+   ]
+  },
+  {
+   "ip": "10.20.0.30",
+   "mac": "00:1a:2b:00:00:06",
+   "hostname": "proxy01",
+   "ports": [
+    {
+     "port": 443,
+     "proto": "tcp",
+     "state": "open",
+     "service": "https",
+     "product": "nginx",
+     "version": "1.24.0"
+    },
+    {
+     "port": 8443,
+     "proto": "tcp",
+     "state": "open",
+     "service": "https-alt",
+     "product": "nginx",
+     "version": "1.24.0"
+    }
+   ]
+  },
+  {
+   "ip": "10.20.0.40",
+   "mac": "de:ad:be:ef:00:40",
+   "hostname": "file01",
+   "ports": [
+    {
+     "port": 445,
+     "proto": "tcp",
+     "state": "open",
+     "service": "smb",
+     "product": "Samba",
+     "version": "4.18.1"
+    },
+    {
+     "port": 22,
+     "proto": "tcp",
+     "state": "open",
+     "service": "ssh",
+     "product": "OpenSSH",
+     "version": "9.2"
+    }
+   ]
+  },
+  {
+   "ip": "10.20.0.50",
+   "mac": "00:1a:2b:00:00:08",
+   "hostname": "ws-hr-01",
+   "ports": [
+    {
+     "port": 3389,
+     "proto": "tcp",
+     "state": "open",
+     "service": "ms-wbt-server",
+     "product": "RDP",
+     "version": ""
+    }
+   ]
+  },
+  {
+   "ip": "10.20.0.60",
+   "mac": "00:1a:2b:00:00:0a",
+   "hostname": "printer-01",
+   "ports": [
+    {
+     "port": 9100,
+     "proto": "tcp",
+     "state": "open",
+     "service": "jetdirect",
+     "product": "",
+     "version": ""
+    }
+   ]
+  },
+  {
+   "ip": "10.20.0.77",
+   "mac": "b8:27:eb:12:34:56",
+   "hostname": "raspberrypi",
+   "ports": [
+    {
+     "port": 22,
+     "proto": "tcp",
+     "state": "open",
+     "service": "ssh",
+     "product": "OpenSSH",
+     "version": "9.2"
+    },
+    {
+     "port": 23,
+     "proto": "tcp",
+     "state": "open",
+     "service": "telnet",
+     "product": "",
+     "version": ""
+    }
+   ]
+  },
+  {
+   "ip": "10.20.0.78",
+   "mac": "00:1a:2b:00:00:99",
+   "hostname": "ws-new-02",
+   "ports": []
+  },
+  {
+   "ip": "10.20.0.52",
+   "mac": "00:1a:2b:00:00:09",
+   "hostname": "ws-fin-01",
+   "ports": []
+  }
+ ]
+}

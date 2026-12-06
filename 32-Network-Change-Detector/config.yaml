@@ -1,0 +1,32 @@
+# Network Change Detector settings (lab values)
+approved_macs:                 # devices that are allowed on the network
+  - "00:1a:2b:00:00:01"
+  - "00:1a:2b:00:00:02"
+  - "00:1a:2b:00:00:03"
+  - "00:1a:2b:00:00:04"
+  - "00:1a:2b:00:00:05"
+  - "00:1a:2b:00:00:06"
+  - "00:1a:2b:00:00:07"
+  - "00:1a:2b:00:00:08"
+  - "00:1a:2b:00:00:09"
+  - "00:1a:2b:00:00:0a"
+approved_mac_prefixes: ["00:1a:2b"]   # fleet vendor prefix: new unknown device with this prefix = medium, others = high
+critical_hosts: ["10.20.0.10", "10.20.0.11"]   # DC and DB server
+risky_ports:                   # port -> why it matters, severity when newly opened
+  23:   ["Telnet (cleartext remote login)", critical]
+  21:   ["FTP (cleartext)", high]
+  445:  ["SMB file sharing", high]
+  3389: ["RDP remote desktop", high]
+  5900: ["VNC remote desktop", high]
+  3306: ["MySQL database", high]
+  1433: ["MSSQL database", high]
+  5432: ["PostgreSQL database", high]
+  6379: ["Redis (often no auth)", critical]
+  27017: ["MongoDB (often no auth)", critical]
+  9200: ["Elasticsearch", high]
+  8080: ["Alternative web / admin panel", medium]
+approved_changes:              # change tickets: (host, port) opened on purpose
+  - {ticket: CHG-1042, host: "10.20.0.30", port: 8443, note: "new reverse proxy"}
+severity_points: {low: 3, medium: 10, high: 25, critical: 40}
+critical_host_multiplier: 1.5
+drift_levels: {low: 0, medium: 25, high: 60, critical: 100}
