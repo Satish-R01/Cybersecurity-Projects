@@ -1,0 +1,21 @@
+# Password spray correlator - lab sample settings
+window_minutes: 60
+spray_min_users: 8              # one IP failing against this many different users = spray
+spray_max_per_user: 4           # ...with only a few tries each (low and slow)
+cluster_prefix: 24              # IPs in the same /24 with the same user agent form one distributed campaign
+cluster_min_ips: 4
+cluster_min_users: 8
+brute_min_fails: 15             # failures against one account from one IP
+mfa_deny_threshold: 4           # denied pushes before an approve = MFA fatigue
+max_speed_kmh: 900              # faster than a plane = impossible travel
+legacy_protocols: [imap, pop3, smtp, ews]
+home_country: IN
+points: {spray: 30, distributed: 35, brute: 25, compromise: 45, fatigue: 40, travel: 30, legacy: 15}
+mitre:
+  spray:       T1110.003
+  distributed: T1110.003
+  brute:       T1110.001
+  compromise:  T1078
+  fatigue:     T1621
+  travel:      T1078
+  legacy:      T1078
