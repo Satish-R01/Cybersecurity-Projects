@@ -1,0 +1,11 @@
+# Sample values for the lab. Tune for your own environment.
+own_account: "111122223333"
+sensitive_actions: [iam:*, "*", sts:AssumeRole, kms:Decrypt, secretsmanager:GetSecretValue, s3:GetObject, s3:DeleteBucket, ec2:*, lambda:*]
+priv_esc:
+  - {name: "CreatePolicyVersion", needs: ["iam:CreatePolicyVersion"], technique: "T1098", why: "rewrite an attached policy to admin"}
+  - {name: "AttachUserPolicy", needs: ["iam:AttachUserPolicy"], technique: "T1098", why: "attach AdministratorAccess to self"}
+  - {name: "PassRole + RunInstances", needs: ["iam:PassRole", "ec2:RunInstances"], technique: "T1578", why: "start a VM with a stronger role and read its credentials"}
+  - {name: "PassRole + Lambda", needs: ["iam:PassRole", "lambda:CreateFunction", "lambda:InvokeFunction"], technique: "T1648", why: "run code as a stronger role"}
+  - {name: "UpdateAssumeRolePolicy", needs: ["iam:UpdateAssumeRolePolicy"], technique: "T1098", why: "let self assume an admin role"}
+  - {name: "CreateAccessKey for others", needs: ["iam:CreateAccessKey"], technique: "T1098.001", why: "mint keys for another user"}
+severity_points: {critical: 40, high: 25, medium: 10, low: 3}

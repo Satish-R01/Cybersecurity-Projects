@@ -37,5 +37,6 @@ Small security tools I'm building while learning SOC, networking, Linux and VAPT
 | 31 | [Attack Timeline Builder](./31-Attack-Timeline-Builder) | Joins a saved web log, SSH log and firewall CSV by attacker IP into a kill-chain timeline (recon, exploit, brute force, login, exfiltration), checks the order, scores each IP and maps stages to MITRE ATT&CK |
 | 32 | [Network Change Detector](./32-Network-Change-Detector) | Compares two saved network scans and finds rogue devices, newly open risky ports, version downgrades, MAC changes and missing servers, checks them against change tickets and scores each host and the whole network |
 | 33 | [Password Spray Correlator](./33-Password-Spray-Correlator) | Joins VPN, M365 and SSH login events to find password spray, distributed low-and-slow spray, brute force, MFA fatigue and impossible travel, groups them by attacker network and lists accounts to reset. |
+| 34 | [IAM Policy Risk Auditor](./34-IAM-Policy-Risk-Auditor) | Reads saved AWS IAM policies, finds admin wildcards, privilege escalation paths, missing MFA and risky role trust, and ranks identities by risk. |
 
 Satish R - https://www.linkedin.com/in/cybersatish

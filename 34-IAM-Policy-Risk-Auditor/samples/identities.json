@@ -1,0 +1,9 @@
+[
+  {"name": "admin-break-glass", "type": "user", "mfa": true, "policies": ["AdminAccess"]},
+  {"name": "dev-ravi", "type": "user", "mfa": false, "policies": ["DevPowerUser"]},
+  {"name": "ci-deployer", "type": "role", "mfa": null, "policies": ["CIDeploy"], "trust": "TrustCI"},
+  {"name": "reports-reader", "type": "user", "mfa": true, "policies": ["ReadReports"]},
+  {"name": "vendor-access", "type": "role", "mfa": null, "policies": ["ReadReports"], "trust": "TrustVendor"},
+  {"name": "public-role", "type": "role", "mfa": null, "policies": ["ReadReports"], "trust": "TrustAnyone"},
+  {"name": "intern-sam", "type": "user", "mfa": false, "policies": ["IamHelper"]}
+]
