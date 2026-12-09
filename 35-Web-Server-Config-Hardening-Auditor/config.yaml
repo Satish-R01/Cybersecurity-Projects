@@ -1,0 +1,6 @@
+# Sample values. Tune for your own policy.
+weak_protocols: [SSLv2, SSLv3, TLSv1, TLSv1.1]
+weak_cipher_words: [RC4, DES, 3DES, MD5, NULL, EXPORT, aNULL, eNULL]
+required_headers: [Strict-Transport-Security, X-Content-Type-Options, X-Frame-Options, Content-Security-Policy]
+sensitive_locations: [/admin, /status, /server-status, /nginx_status, /phpmyadmin]
+severity_points: {critical: 35, high: 20, medium: 10, low: 4}
