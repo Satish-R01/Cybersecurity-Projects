@@ -1,0 +1,17 @@
+# Sample values. Patterns match the lab's fake tokens as well as real formats, but nothing is ever sent anywhere.
+patterns:
+  aws_access_key_id: {regex: "\\b(AKIA|ASIA)[A-Z0-9]{16}\\b", severity: critical, cwe: CWE-798}
+  github_token: {regex: "\\bgh[pousr]_[A-Za-z0-9]{36}\\b", severity: critical, cwe: CWE-798}
+  slack_token: {regex: "\\bxox[baprs]-[A-Za-z0-9-]{20,}\\b", severity: high, cwe: CWE-798}
+  private_key: {regex: "-----BEGIN (RSA |EC |OPENSSH )?PRIVATE KEY-----", severity: critical, cwe: CWE-321}
+  jwt: {regex: "\\beyJ[A-Za-z0-9_-]{8,}\\.eyJ[A-Za-z0-9_-]{8,}\\.[A-Za-z0-9_-]{4,}\\b", severity: high, cwe: CWE-798}
+  db_url_password: {regex: "\\b(postgres|postgresql|mysql|mongodb|redis)://[^\\s:/@]+:([^\\s@]{4,})@", severity: high, cwe: CWE-798}
+  generic_secret: {regex: "(?i)(secret|passw(?:or)?d|api[_-]?key|token)\\w*\\s*[:=]\\s*['\"]([^'\"\\s]{8,})['\"]", severity: medium, cwe: CWE-798}
+entropy_min: 3.5          # bits per character for generic_secret values
+placeholder_words: [example, changeme, your_, yourpassword, dummy, placeholder, xxxx, "<", "${", "{{", sample, todo]
+test_path_hints: [test, tests, fixtures, mock, docs, example]
+ignore_paths: [package-lock.json, yarn.lock]
+redact_keep: 4
+points: {critical: 40, high: 25, medium: 10}
+exposure_bonus: {still_in_head: 20, removed_but_in_history: 10, public_repo_flag: 15}
+priority_cutoffs: {P1: 70, P2: 45, P3: 20}

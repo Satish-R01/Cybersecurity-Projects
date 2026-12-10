@@ -39,5 +39,6 @@ Small security tools I'm building while learning SOC, networking, Linux and VAPT
 | 33 | [Password Spray Correlator](./33-Password-Spray-Correlator) | Joins VPN, M365 and SSH login events to find password spray, distributed low-and-slow spray, brute force, MFA fatigue and impossible travel, groups them by attacker network and lists accounts to reset. |
 | 34 | [IAM Policy Risk Auditor](./34-IAM-Policy-Risk-Auditor) | Reads saved AWS IAM policies, finds admin wildcards, privilege escalation paths, missing MFA and risky role trust, and ranks identities by risk. |
 | 35 | [Web Server Config Hardening Auditor](./35-Web-Server-Config-Hardening-Auditor) | Reads saved nginx and Apache configs and finds weak TLS and ciphers, missing security headers, directory listing, unprotected status pages and the off-by-slash alias bug, then grades each file with fixes |
+| 36 | [Git Secrets History Scanner](./36-Git-Secrets-History-Scanner) | Reads a saved git log -p, finds AWS keys, tokens, private keys, JWTs and database passwords, follows each secret across commits (still in HEAD or only in history), redacts values and ranks them P1-P4 |
 
 Satish R - https://www.linkedin.com/in/cybersatish
