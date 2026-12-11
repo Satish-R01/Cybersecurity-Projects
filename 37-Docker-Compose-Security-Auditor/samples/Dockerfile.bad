@@ -1,0 +1,9 @@
+FROM python:latest
+ENV DB_PASSWORD=Sup3rS3cretLabValue
+ARG API_TOKEN=lab-not-a-real-token-1234
+RUN apt-get update && apt-get install -y sudo curl
+RUN curl -sSL http://203.0.113.10/install.sh | bash
+ADD http://203.0.113.10/app.tar.gz /opt/
+COPY . /app
+RUN chmod -R 777 /app
+CMD ["python", "/app/main.py"]

@@ -1,0 +1,20 @@
+services:
+  web:
+    image: lab/web:latest
+    privileged: true
+    network_mode: host
+    cap_add: [SYS_ADMIN]
+    volumes:
+      - /var/run/docker.sock:/var/run/docker.sock
+      - ./app:/app
+    environment:
+      - SECRET_KEY=labsecretvalue99
+  db:
+    image: postgres:16
+    ports:
+      - "5432:5432"
+    environment:
+      POSTGRES_PASSWORD: LabPassw0rd!
+  cache:
+    image: redis:7
+    ports: ["6379:6379"]

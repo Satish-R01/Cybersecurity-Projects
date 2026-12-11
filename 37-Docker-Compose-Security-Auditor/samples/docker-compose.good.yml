@@ -1,0 +1,18 @@
+services:
+  web:
+    image: lab/web:1.4.2
+    read_only: true
+    security_opt: ["no-new-privileges:true"]
+    mem_limit: 256m
+    cpus: 0.5
+    ports: ["127.0.0.1:8080:8080"]
+    environment:
+      DB_PASSWORD: ${DB_PASSWORD}
+  db:
+    image: postgres:16
+    read_only: true
+    security_opt: ["no-new-privileges:true"]
+    mem_limit: 512m
+    ports: ["127.0.0.1:5432:5432"]
+    environment:
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}

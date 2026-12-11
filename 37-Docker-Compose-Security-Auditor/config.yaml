@@ -1,0 +1,7 @@
+# lab thresholds and weights
+sensitive_ports: [3306, 5432, 6379, 27017, 9200, 2375, 11211]
+secret_words: [password, passwd, secret, token, api_key, apikey, private_key]
+dangerous_caps: [SYS_ADMIN, NET_ADMIN, SYS_PTRACE, SYS_MODULE, DAC_READ_SEARCH, ALL]
+sensitive_mounts: [/var/run/docker.sock, /, /etc, /proc, /sys, /root, /var/lib/docker]
+severity_points: {CRITICAL: 40, HIGH: 25, MEDIUM: 10, LOW: 4}
+grade_bands: {A: 0, B: 15, C: 40, D: 80}
