@@ -1,0 +1,42 @@
+{
+  "name": "lab-finance-reports",
+  "classification": "confidential",
+  "public_access_block": {
+    "BlockPublicAcls": true,
+    "IgnorePublicAcls": true,
+    "BlockPublicPolicy": true,
+    "RestrictPublicBuckets": true
+  },
+  "acl": [],
+  "policy": {
+    "Version": "2012-10-17",
+    "Statement": [
+      {
+        "Effect": "Allow",
+        "Principal": {
+          "AWS": "arn:aws:iam::999988887777:root"
+        },
+        "Action": "s3:*",
+        "Resource": "arn:aws:s3:::lab-finance-reports/*"
+      },
+      {
+        "Sid": "TLSOnly",
+        "Effect": "Deny",
+        "Principal": "*",
+        "Action": "s3:*",
+        "Resource": [
+          "arn:aws:s3:::lab-finance-reports",
+          "arn:aws:s3:::lab-finance-reports/*"
+        ],
+        "Condition": {
+          "Bool": {
+            "aws:SecureTransport": "false"
+          }
+        }
+      }
+    ]
+  },
+  "encryption": "aws:kms",
+  "versioning": true,
+  "logging": true
+}

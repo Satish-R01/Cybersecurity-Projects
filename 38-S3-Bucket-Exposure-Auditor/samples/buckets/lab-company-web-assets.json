@@ -1,0 +1,45 @@
+{
+  "name": "lab-company-web-assets",
+  "classification": "public",
+  "public_access_block": {
+    "BlockPublicAcls": false,
+    "IgnorePublicAcls": false,
+    "BlockPublicPolicy": false,
+    "RestrictPublicBuckets": false
+  },
+  "acl": [
+    {
+      "grantee": "AllUsers",
+      "permission": "READ"
+    }
+  ],
+  "policy": {
+    "Version": "2012-10-17",
+    "Statement": [
+      {
+        "Effect": "Allow",
+        "Principal": "*",
+        "Action": "s3:GetObject",
+        "Resource": "arn:aws:s3:::lab-company-web-assets/*"
+      },
+      {
+        "Sid": "TLSOnly",
+        "Effect": "Deny",
+        "Principal": "*",
+        "Action": "s3:*",
+        "Resource": [
+          "arn:aws:s3:::lab-company-web-assets",
+          "arn:aws:s3:::lab-company-web-assets/*"
+        ],
+        "Condition": {
+          "Bool": {
+            "aws:SecureTransport": "false"
+          }
+        }
+      }
+    ]
+  },
+  "encryption": "AES256",
+  "versioning": true,
+  "logging": true
+}

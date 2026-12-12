@@ -41,5 +41,6 @@ Small security tools I'm building while learning SOC, networking, Linux and VAPT
 | 35 | [Web Server Config Hardening Auditor](./35-Web-Server-Config-Hardening-Auditor) | Reads saved nginx and Apache configs and finds weak TLS and ciphers, missing security headers, directory listing, unprotected status pages and the off-by-slash alias bug, then grades each file with fixes |
 | 36 | [Git Secrets History Scanner](./36-Git-Secrets-History-Scanner) | Reads a saved git log -p, finds AWS keys, tokens, private keys, JWTs and database passwords, follows each secret across commits (still in HEAD or only in history), redacts values and ranks them P1-P4 |
 | 37 | [Docker Compose Security Auditor](./37-Docker-Compose-Security-Auditor) | Reads saved Dockerfiles and compose files and finds root users, privileged containers, docker.sock mounts, exposed database ports, secrets in ENV and unpinned images, maps them to CIS Docker and MITRE, and grades each file with fixes |
+| 38 | [S3 Bucket Exposure Auditor](./38-S3-Bucket-Exposure-Auditor) | Reads saved S3 bucket ACLs, policies and Block Public Access settings, works out which buckets are really public or open to unknown accounts, weights by data classification, maps to CIS AWS and MITRE T1530, and grades each bucket with fixes |
 
 Satish R - https://www.linkedin.com/in/cybersatish

@@ -1,0 +1,36 @@
+{
+  "name": "lab-hr-records-backup",
+  "classification": "restricted",
+  "public_access_block": {
+    "BlockPublicAcls": true,
+    "IgnorePublicAcls": false,
+    "BlockPublicPolicy": false,
+    "RestrictPublicBuckets": false
+  },
+  "acl": [
+    {
+      "grantee": "AuthenticatedUsers",
+      "permission": "READ"
+    }
+  ],
+  "policy": {
+    "Version": "2012-10-17",
+    "Statement": [
+      {
+        "Effect": "Allow",
+        "Principal": "*",
+        "Action": [
+          "s3:GetObject",
+          "s3:ListBucket"
+        ],
+        "Resource": [
+          "arn:aws:s3:::lab-hr-records-backup",
+          "arn:aws:s3:::lab-hr-records-backup/*"
+        ]
+      }
+    ]
+  },
+  "encryption": null,
+  "versioning": false,
+  "logging": false
+}

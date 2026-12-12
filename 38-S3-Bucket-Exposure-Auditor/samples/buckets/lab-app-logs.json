@@ -1,0 +1,27 @@
+{
+  "name": "lab-app-logs",
+  "classification": "internal",
+  "public_access_block": {
+    "BlockPublicAcls": true,
+    "IgnorePublicAcls": true,
+    "BlockPublicPolicy": true,
+    "RestrictPublicBuckets": true
+  },
+  "acl": [],
+  "policy": {
+    "Version": "2012-10-17",
+    "Statement": [
+      {
+        "Effect": "Allow",
+        "Principal": {
+          "AWS": "arn:aws:iam::111122223333:role/log-writer"
+        },
+        "Action": "s3:PutObject",
+        "Resource": "arn:aws:s3:::lab-app-logs/*"
+      }
+    ]
+  },
+  "encryption": "AES256",
+  "versioning": false,
+  "logging": false
+}

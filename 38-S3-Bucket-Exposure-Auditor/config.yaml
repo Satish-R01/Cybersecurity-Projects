@@ -1,0 +1,12 @@
+trusted_accounts: ["111122223333"]
+classification_multiplier: {public: 0.5, internal: 1.0, confidential: 1.3, restricted: 1.5}
+weights:
+  S3001: 45   # public ACL grant
+  S3002: 60   # policy allows everyone
+  S3003: 15   # public access block incomplete
+  S3004: 20   # no default encryption
+  S3005: 15   # no versioning
+  S3006: 10   # no access logging
+  S3007: 20   # no TLS-only policy
+  S3008: 50   # untrusted account
+  S3009: 30   # wildcard actions
