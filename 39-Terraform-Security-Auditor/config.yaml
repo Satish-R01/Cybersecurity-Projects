@@ -1,0 +1,15 @@
+weights:
+  TF001: 80
+  TF002: 85
+  TF003: 75
+  TF004: 55
+  TF005: 85
+  TF006: 90
+  TF007: 50
+  TF008: 70
+  TF009: 45
+  TF010: 40
+sensitive_ports: [22, 3389, 3306, 5432, 1433, 6379, 27017]
+public_cidrs: ["0.0.0.0/0", "::/0"]
+exposed_bonus: 15
+secret_words: ["password", "secret", "token", "api_key", "access_key"]

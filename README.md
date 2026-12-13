@@ -42,5 +42,6 @@ Small security tools I'm building while learning SOC, networking, Linux and VAPT
 | 36 | [Git Secrets History Scanner](./36-Git-Secrets-History-Scanner) | Reads a saved git log -p, finds AWS keys, tokens, private keys, JWTs and database passwords, follows each secret across commits (still in HEAD or only in history), redacts values and ranks them P1-P4 |
 | 37 | [Docker Compose Security Auditor](./37-Docker-Compose-Security-Auditor) | Reads saved Dockerfiles and compose files and finds root users, privileged containers, docker.sock mounts, exposed database ports, secrets in ENV and unpinned images, maps them to CIS Docker and MITRE, and grades each file with fixes |
 | 38 | [S3 Bucket Exposure Auditor](./38-S3-Bucket-Exposure-Auditor) | Reads saved S3 bucket ACLs, policies and Block Public Access settings, works out which buckets are really public or open to unknown accounts, weights by data classification, maps to CIS AWS and MITRE T1530, and grades each bucket with fixes |
+| 39 | [Terraform Security Auditor](./39-Terraform-Security-Auditor) | Reads saved Terraform files, finds open admin ports, public S3 and RDS, unencrypted storage, IAM star policies, hardcoded secrets and weak IMDS, and scores internet-reachable instances higher |
 
 Satish R - https://www.linkedin.com/in/cybersatish
